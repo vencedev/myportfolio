@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121212">
+  <title>Portfolio Admin | Vencedev</title>
+  <link rel="shortcut icon" href="./assets/images/id_vencedev.png" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="admin-page">
+    <section class="admin-shell">
+      <header class="admin-header">
+        <a class="admin-back-link" href="./index.html">&larr; View portfolio</a>
+        <h1 class="h2 article-title">Portfolio editor</h1>
+        <p>Add, edit, or remove projects here. Start the local editor with <code>npm start</code>, then open <code>http://127.0.0.1:3000/admin.html</code>.</p>
+      </header>
+
+      <section class="admin-access content-card" aria-labelledby="portfolio-title">
+        <div>
+          <h2 class="h3" id="portfolio-title">Manage portfolio projects</h2>
+          <p>Save writes project details to <code>portfolio-data.json</code> and uploaded images to <code>assets/images</code>.</p>
+        </div>
+        <p class="admin-status" data-admin-status role="status" aria-live="polite">Loading projects…</p>
+      </section>
+
+      <div class="admin-editor" data-project-editor></div>
+
+      <dialog class="admin-wizard" data-project-wizard aria-labelledby="project-wizard-heading">
+        <form class="admin-wizard-form" data-project-wizard-form>
+          <header class="admin-wizard-header">
+            <p class="admin-wizard-progress" data-project-wizard-progress>Step 1 of 2</p>
+            <h2 class="h3" id="project-wizard-heading" tabindex="-1" data-project-wizard-heading>Project details</h2>
+            <p class="admin-wizard-help" data-project-wizard-help>Start with the project details.</p>
+          </header>
+
+          <div class="admin-wizard-fields" data-project-wizard-details>
+            <label class="admin-field">
+              Project title
+              <input class="form-input" type="text" maxlength="100" required data-wizard-title>
+            </label>
+            <label class="admin-field">
+              Description
+              <textarea class="form-input admin-description-input" maxlength="2000"
+                placeholder="Add a short description for this project." data-wizard-description></textarea>
+            </label>
+            <label class="admin-field">
+              Website URL (optional)
+              <input class="form-input" type="url" maxlength="2048" placeholder="https://example.com"
+                data-wizard-website>
+            </label>
+            <label class="admin-field">
+              Category
+              <select class="form-input" data-wizard-category>
+                <option>Web design</option>
+                <option>Applications</option>
+                <option selected>Web development</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="admin-wizard-fields" data-project-wizard-images hidden>
+            <label class="admin-field">
+              Project images (select multiple)
+              <input class="form-input admin-image-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif"
+                multiple required data-wizard-images-input>
+            </label>
+            <p class="admin-image-note" data-wizard-images-note>Select at least one image. You can add up to 30.</p>
+            <div class="admin-image-gallery" data-wizard-images-gallery></div>
+          </div>
+
+          <p class="admin-wizard-status" data-project-wizard-status role="status" aria-live="polite"></p>
+
+          <footer class="admin-wizard-actions">
+            <button class="admin-wizard-cancel" type="button" data-wizard-cancel>Cancel</button>
+            <div class="admin-wizard-navigation">
+              <button class="admin-wizard-back" type="button" data-wizard-back hidden>Back</button>
+              <button class="form-btn admin-wizard-next" type="button" data-wizard-next>Next: images</button>
+              <button class="form-btn admin-wizard-create" type="submit" data-wizard-create hidden>Add project</button>
+            </div>
+          </footer>
+        </form>
+      </dialog>
+    </section>
+  </main>
+
+  <script src="./assets/js/admin.js"></script>
+</body>
+
+</html>

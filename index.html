@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vencedev Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/id_vencedev.png" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/id_vencedev.png" alt="Vencent Abis" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Vencent Abis">Vencent Abis</h1>
+
+          <p class="title"> Engineering Assistant </p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:abisvencentcris@gmail.com" class="contact-link">abisvencentcris@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+639939464818" class="contact-link">+63 993 946 4818</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Palawan, Philippines</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://wa.me/qr/6UIUAUQ3GQLJG1" class="social-link">
+              <ion-icon name="logo-whatsapp"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://x.com/VencentCris" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.instagram.com/dvenzy_" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <!--<li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li> -->
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text" style="text-align: justify;">
+          <p>
+            Hi, I’m Vencent Abis, I'm a Engineering Graduate. I combine the structural problem-solving of an engineer
+            with hands-on digital operations. Whether you need your daily inbox and calendar managed, custom social
+            media graphics designed in Canva and SketchUp, or complete end-to-end automations built with n8n and Linux
+            hosting, I can help you streamline your workflow and free up your time for what matters most. Let's work
+            together to make your business more efficient and effective.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Here's what I do</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Engineering</h4>
+
+                <p class="service-item-text">
+                  Applying engineering principles to design and implement effective solutions.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Vibe Coding</h4>
+
+                <p class="service-item-text">
+                  Leveraging the latest technologies to create efficient and scalable solutions.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-email.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title"> Email Management </h4>
+
+                <p class="service-item-text">
+                  Efficient management of email communications and workflows.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-n8n.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Automation</h4>
+
+                <p class="service-item-text">
+                  Automating repetitive tasks to save time and reduce errors.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-calendar.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Schedule Management</h4>
+
+                <p class="service-item-text">
+                  Efficiently managing and organizing schedules to maximize productivity.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-marketing.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Work to Value</h4>
+
+                <p class="service-item-text">
+                  Focusing on delivering value through strategic work approaches.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - Techs I work with
+        -->
+
+        <section class="techstack">
+
+          <h3 class="h3 techstack-title">Technologies I Work With</h3>
+
+          <ul class="techstack-list">
+
+            <li>
+              <a href="https://n8n.io/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/n8n" alt="n8n logo" width="54" height="54">
+                <span>n8n</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.wordpress.org/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/ubuntu" alt="WordPress logo" width="54" height="54">
+                <span>Ubuntu</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5 logo" width="54" height="54">
+                <span>HTML5</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/css" alt="CSS3 logo" width="54" height="54">
+                <span>CSS</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"
+                rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript logo" width="54" height="54">
+                <span>JavaScript</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/Next.js" alt="GitHub logo" width="54" height="54">
+                <span>Next JS</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://calendar.google.com/calendar/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/googlecalendar" alt="GitHub logo" width="54" height="54">
+                <span>Google Calendar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://mail.google.com/mail/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/gmail" alt="GitHub logo" width="54" height="54">
+                <span>G-mail</span>
+              </a>
+            </li>
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web design</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Applications</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web development</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web design</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Applications</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web development</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list" data-project-list></ul>
+          <p class="project-status" data-project-status aria-live="polite"></p>
+
+        </section>
+
+      </article>
+
+      <div class="project-modal-container" data-project-modal-container>
+        <div class="overlay" data-project-overlay></div>
+
+        <section class="project-modal-panel">
+          <button class="modal-close-btn" data-project-modal-close-btn>
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+
+          <div class="project-modal-gallery">
+            <button class="project-gallery-btn project-gallery-prev" type="button" aria-label="Previous project image" data-project-modal-prev>
+              <ion-icon name="chevron-back-outline"></ion-icon>
+            </button>
+            <a class="project-modal-image-link" href="" target="_blank" rel="noopener noreferrer"
+              aria-label="Open full-size project image in a new tab" title="Click to view full-size image"
+              data-project-modal-image-link>
+              <img src="" alt="Portfolio preview" data-project-modal-img>
+            </a>
+            <button class="project-gallery-btn project-gallery-next" type="button" aria-label="Next project image" data-project-modal-next>
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>
+            <p class="project-gallery-count" data-project-modal-count></p>
+          </div>
+          <h3 class="h3 project-modal-title" data-project-modal-title></h3>
+          <a class="project-website-link" href="" target="_blank" rel="noopener noreferrer"
+            data-project-modal-website hidden>Visit website</a>
+          <p class="project-modal-description" id="project-modal-description" data-project-modal-description></p>
+          <button class="project-description-toggle" type="button" aria-controls="project-modal-description"
+            aria-expanded="false" data-project-description-toggle hidden>View more</button>
+        </section>
+      </div>
+
+      <!--
+        - #BLOG
+      -->
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14490890.604265979!2d111.93785241135987!3d11.522199538579661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x324053215f87de63%3A0x784790ef7a29da57!2sPhilippines!5e1!3m2!1sen!2sph!4v1788870770501!5m2!1sen!2sph"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="https://formsubmit.co/abisvencentcris@gmail.com" method="POST" class="form" data-form>
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Portfolio Contact Form Submission">
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" data-form-btn disabled>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

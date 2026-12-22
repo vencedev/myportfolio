@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "id": "new-project-1",
+      "title": "Lisensyado PH",
+      "category": "Applications",
+      "images": [
+        "./assets/images/new-project-1-5b40e023-73aa-4267-a2b4-6c997a4fe4ed.png",
+        "./assets/images/new-project-1-294c6f4e-91bc-4a83-82bb-e3be618eb7f9.png",
+        "./assets/images/new-project-1-fa5ab32f-a40e-4f33-96e8-c5dc0cbaf338.png"
+      ],
+      "description": "A REVIEW APP FOR ENGINEERING STUDENTS\nFeatures:\nA. STUDENTS\n   1. Interactive Learning  [ FlashCards & Practice Problems]\n  2. Study Planner\nB. PORTALS\n  1.  Admin Portal with staff portals\n  2. Students Portal",
+      "websiteUrl": "https://lisensyadoph.vencedev-portfolio.online/"
+    }
+  ]
+}
