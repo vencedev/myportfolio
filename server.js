@@ -382,6 +382,7 @@ if (!Number.isInteger(port) || port < 1024 || port > 65535) {
 }
 
 server.listen(port, "127.0.0.1", () => {
-  console.log(`Portfolio editor running at http://127.0.0.1:${port}/admin.html`);
+  console.log(`Portfolio running at http://127.0.0.1:${port}/`);
+  console.log(`Admin editor: http://127.0.0.1:${port}/admin.html`);
   console.log("Press Ctrl+C to stop the server.");
 });
